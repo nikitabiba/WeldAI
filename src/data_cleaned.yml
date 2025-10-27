@@ -1,0 +1,16 @@
+path: C:/Users/kiril/OneDrive/Рабочий стол/Учёба/3 курс/Моя профессия ИТ/Репозиторий/WeldInspectionCV/DATA
+train: train_cleaned/images
+val: val_cleaned/images
+
+nc: 8
+names:
+  [
+    "пора",
+    "включение",
+    "подрез",
+    "эталон1",
+    "эталон2",
+    "утяжина",
+    "несплавление",
+    "непровар корня",
+  ]
